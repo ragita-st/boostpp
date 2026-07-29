@@ -1,0 +1,7 @@
+exportPattern("^[[:alpha:]]+")
+
+S3method(predict, boostpp_model)
+S3method(summary, boostpp_model)
+S3method(print, boostpp_model)
+S3method(print, boostpp_data)
+S3method(print, summary.boostpp_model)
